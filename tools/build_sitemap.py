@@ -48,14 +48,12 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"{urls}\n</urlset>\n",
-        encoding="utf-8", newline="
-",
+        encoding="utf-8", newline="\n",
     )
     (ROOT / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\n"
         f"Sitemap: {SITE}/sitemap.xml\n",
-        encoding="utf-8", newline="
-",
+        encoding="utf-8", newline="\n",
     )
     print(f"sitemap.xml: {len(entries)} pages")
     for p, _ in entries:
