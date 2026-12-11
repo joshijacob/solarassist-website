@@ -478,13 +478,22 @@ footer {
     background: #25D366;
 }
 
+.sticky-cta.is-hidden {
+    display: none !important;
+}
+
 /* =====================================================
    11. RESPONSIVE
 ===================================================== */
 @media (max-width: 992px) {
     .nav-menu,
-    .cta-buttons {
+    .header-container .cta-buttons {
         display: none;
+    }
+
+    .cta-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .mobile-menu-btn {
@@ -495,6 +504,10 @@ footer {
 @media (max-width: 768px) {
     .sticky-cta {
         display: flex;
+    }
+
+    body {
+        padding-bottom: 52px; /* room for the sticky call bar */
     }
 
     .hero h1 {

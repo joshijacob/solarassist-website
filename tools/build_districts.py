@@ -353,6 +353,12 @@ def build(slug, d):
   </div>
 </footer>
 
+<!-- Sticky mobile call bar -->
+<div class="sticky-cta">
+  <a href="tel:+918281770660" class="sticky-call"><i class="fas fa-phone"></i> Call Now</a>
+  <a href="{wa_link}" target="_blank" class="sticky-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+</div>
+
 <script src="/js/script.js"></script>
 </body>
 </html>

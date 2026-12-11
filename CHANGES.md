@@ -17,6 +17,11 @@ To publish: replace the repository's files with these (keep any repo-only files 
 - **Google Tag Manager (GTM-MBQN5N63)** – was missing on 5 pages (about, contact, testimonials,
   why-choose-us, solar-monitoring-support). Added.
 
+- **Mobile Call/WhatsApp buttons** – below 992px the CSS hid *every* `.cta-buttons` block, so phones
+  had no call or WhatsApp button at all, and the sticky call bar (styled in CSS) was never added to
+  any page. Now only the header buttons hide on mobile, and every page has the sticky Call/WhatsApp
+  bar. Fixed `script.js`, which would have shown that bar on desktop.
+
 ## Service area: 2 → 4 districts
 - Pathanamthitta, Kottayam, **Alappuzha**, **Kollam** in all titles, meta descriptions, intros,
   coverage cards, footers and the FAQ (visible text and FAQ schema).

@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             }
 
-            stickyCTA.style.display = hideCTA ? 'none' : 'flex';
+            stickyCTA.classList.toggle('is-hidden', hideCTA);
         });
     }
 
