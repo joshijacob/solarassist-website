@@ -374,5 +374,6 @@ if __name__ == "__main__":
     for slug, d in DISTRICTS.items():
         out = ROOT / f"solar-service-{slug}" / "index.html"
         out.parent.mkdir(exist_ok=True)
-        out.write_text(build(slug, d), encoding="utf-8")
+        out.write_text(build(slug, d), encoding="utf-8", newline="
+")
         print("built", out.relative_to(ROOT).as_posix())
