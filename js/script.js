@@ -117,6 +117,69 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     /* =========================================
+       INSTALLER PARTNER FORM -> WHATSAPP
+    ========================================= */
+    const partnerForm = document.getElementById('partnerForm');
+
+    if (partnerForm) {
+        const partnerError = document.getElementById('partnerError');
+        const partnerSuccess = document.getElementById('partnerSuccess');
+        const districtBox = document.getElementById('partnerDistricts');
+
+        partnerForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            let firstInvalid = null;
+            partnerForm.querySelectorAll('[required]').forEach(field => {
+                const ok = field.value.trim() !== '' && field.checkValidity();
+                field.classList.toggle('invalid', !ok);
+                if (!ok && !firstInvalid) firstInvalid = field;
+            });
+
+            const districts = [...partnerForm.querySelectorAll('input[name="districts"]:checked')].map(c => c.value);
+            districtBox.classList.toggle('invalid', districts.length === 0);
+
+            if (firstInvalid || districts.length === 0) {
+                partnerError.textContent = 'Please fill in all fields marked * and choose at least one district.';
+                partnerError.style.display = 'block';
+                (firstInvalid || districtBox.querySelector('input')).focus();
+                return;
+            }
+            partnerError.style.display = 'none';
+
+            const v = id => (document.getElementById(id)?.value || '').trim();
+            const lines = [
+                '*Installer Partner Enquiry – solarassist.in*',
+                '',
+                'Company: ' + v('company'),
+                'Contact: ' + v('contactName'),
+                'Phone: ' + v('partnerPhone'),
+                'Districts: ' + districts.join(', '),
+            ];
+            if (v('siteCount')) lines.push('Approx. sites: ' + v('siteCount'));
+            if (v('partnerBrands')) lines.push('Inverter brands: ' + v('partnerBrands'));
+            if (v('partnerMessage')) lines.push('', 'Needs: ' + v('partnerMessage'));
+
+            const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+
+            if (window.gtag) {
+                gtag('event', 'installer_partner_submit', { districts: districts.join(',') });
+            }
+
+            const win = window.open(url, '_blank');
+            if (!win) window.location.href = url;
+
+            if (partnerSuccess) partnerSuccess.style.display = 'block';
+        });
+
+        partnerForm.addEventListener('input', e => e.target.classList.remove('invalid'));
+        partnerForm.addEventListener('change', e => {
+            e.target.classList.remove('invalid');
+            if (e.target.name === 'districts') districtBox.classList.remove('invalid');
+        });
+    }
+
+    /* =========================================
        ACTIVE NAV LINK (SEO + UX)
     ========================================= */
     const currentPath = window.location.pathname.replace('/', '') || 'index.html';

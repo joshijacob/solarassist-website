@@ -193,6 +193,7 @@ def build(slug, d):
     <nav class="nav-menu">
       <a href="/" class="nav-link">Home</a>
       <a href="/services/" class="nav-link active">Services</a>
+      <a href="/for-installers/" class="nav-link">For Installers</a>
       <a href="/about/" class="nav-link">About</a>
       <a href="/why-choose-us/" class="nav-link">Why Choose Us</a>
       <a href="/testimonials/" class="nav-link">Testimonials</a>
@@ -218,6 +219,7 @@ def build(slug, d):
 <div class="mobile-nav" id="mobileNav">
   <a href="/" class="nav-link">Home</a>
   <a href="/services/" class="nav-link active">Services</a>
+  <a href="/for-installers/" class="nav-link">For Installers</a>
   <a href="/about/" class="nav-link">About</a>
   <a href="/why-choose-us/" class="nav-link">Why Choose Us</a>
   <a href="/testimonials/" class="nav-link">Testimonials</a>
@@ -338,6 +340,7 @@ def build(slug, d):
       <ul class="footer-links">
         <li><a href="/">Home</a></li>
         <li><a href="/services/">Services</a></li>
+        <li><a href="/for-installers/">For Installers</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>
     </div>

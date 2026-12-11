@@ -50,8 +50,13 @@ To publish: replace the repository's files with these (keep any repo-only files 
   two pages that never existed). `vercel.json` 301-redirects it to `/solar-service-kottayam/`.
 - `api/send-email.js` and `send_email.php` are not used by any page; left unchanged.
 
+## For Installers page (new)
+- `/for-installers/`: service-partner page for installers – what we handle, how it works, FAQ,
+  and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
+  "Who We Help" section on the homepage.
+
 ## SEO files (new)
-- `sitemap.xml` (20 pages) and `robots.txt`. Regenerate with `python tools/build_sitemap.py`.
+- `sitemap.xml` (21 pages) and `robots.txt`. Regenerate with `python tools/build_sitemap.py`.
 - `.vercelignore` keeps `tools/` off the live site.
 
 ## After deploying

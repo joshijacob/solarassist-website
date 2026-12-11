@@ -375,6 +375,31 @@ textarea.form-control {
     background: #fff;
 }
 
+.group-label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.checkbox-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.checkbox-group.invalid {
+    border-color: #d93025;
+}
+
 .form-control.invalid {
     border-color: #d93025;
 }
