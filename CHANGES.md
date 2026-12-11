@@ -55,6 +55,12 @@ To publish: replace the repository's files with these (keep any repo-only files 
   and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
   "Who We Help" section on the homepage.
 
+## Installer partnership options
+- `/for-installers/`: new "Ways to Work With Us" section – Per-Job Service, AMC Partner,
+  Warranty & Breakdown Cover – plus a 4-step "Getting Started" onboarding.
+- Partner form has a "Preferred arrangement" choice, included in the WhatsApp enquiry.
+- "How is the work charged?" FAQ (visible + schema) explains per-visit vs multi-site pricing. No rates published.
+
 ## Content expansion
 - Homepage: "Why your solar system needs regular service", common problems, how it works (~410 words).
 - Service pages expanded to ~480–620 words with practical guides and a visible FAQ + FAQPage schema:

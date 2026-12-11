@@ -158,6 +158,7 @@ document.addEventListener('DOMContentLoaded', function () {
             ];
             if (v('siteCount')) lines.push('Approx. sites: ' + v('siteCount'));
             if (v('partnerBrands')) lines.push('Inverter brands: ' + v('partnerBrands'));
+            if (v('arrangement')) lines.push('Preferred arrangement: ' + v('arrangement'));
             if (v('partnerMessage')) lines.push('', 'Needs: ' + v('partnerMessage'));
 
             const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
