@@ -9,8 +9,9 @@
 }
 
 :root {
-    --primary: #FF9800;
-    --secondary: #2196F3;
+    --primary: #1B5E20;      /* logo dark green */
+    --secondary: #F2B01E;    /* logo gold */
+    --accent-green: #7CB342; /* logo leaf green */
     --dark: #333;
     --light: #f8f9fa;
     --gray: #6c757d;
@@ -91,6 +92,13 @@ header {
     color: var(--dark);
 }
 
+/* Brand logo image */
+.logo img {
+    height: 44px;
+    width: auto;
+    display: block;
+}
+
 .logo-text span {
     color: var(--primary);
 }
@@ -161,16 +169,16 @@ header {
 }
 
 .btn-primary:hover {
-    background: #e68900;
+    background: #144A18;
 }
 
 .btn-secondary {
     background: var(--secondary);
-    color: #fff;
+    color: #1B3A1F;
 }
 
 .btn-secondary:hover {
-    background: #0b7dda;
+    background: #E0A100;
 }
 
 .btn-outline {
@@ -471,7 +479,7 @@ footer {
 }
 
 .sticky-call {
-    background: var(--secondary);
+    background: var(--primary);
 }
 
 .sticky-whatsapp {
@@ -502,6 +510,10 @@ footer {
 }
 
 @media (max-width: 768px) {
+    .logo img {
+        height: 38px;
+    }
+
     .sticky-cta {
         display: flex;
     }

@@ -101,6 +101,7 @@ def build(slug, d):
                     "@type": "LocalBusiness",
                     "name": "Solar Assist",
                     "url": SITE + "/",
+                    "logo": SITE + "/images/logo/solar-assist-logo-600.png",
                     "telephone": "+91-8281770660",
                     "email": "solarassist25@gmail.com",
                     "address": {
@@ -140,6 +141,11 @@ def build(slug, d):
         content="{escape(desc)}" />
 
   <link rel="canonical" href="{url}" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/images/logo/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1B5E20" />
 
   <!-- Global CSS -->
   <link rel="stylesheet" href="/css/style.css" />
@@ -181,8 +187,7 @@ def build(slug, d):
   <div class="container header-container">
 
     <a href="/" class="logo">
-      <i class="fas fa-sun logo-icon"></i>
-      <span class="logo-text">Solar <span>Assist</span></span>
+      <img src="/images/logo/solar-assist-logo.webp" srcset="/images/logo/solar-assist-logo.webp 1x, /images/logo/solar-assist-logo@2x.webp 2x" alt="Solar Assist – Solar Service &amp; AMC" width="168" height="44" />
     </a>
 
     <nav class="nav-menu">

@@ -22,6 +22,13 @@ To publish: replace the repository's files with these (keep any repo-only files 
   any page. Now only the header buttons hide on mobile, and every page has the sticky Call/WhatsApp
   bar. Fixed `script.js`, which would have shown that bar on desktop.
 
+## Brand logo and colours
+- New logo in the header of every page (`images/logo/solar-assist-logo.webp`, 2x version for sharp screens).
+- Favicon (`favicon.ico`, `images/logo/favicon-32.png`) and phone home-screen icon (`apple-touch-icon.png`)
+  made from the logo's S + sun mark.
+- Site colours changed from orange/blue to the logo's dark green (#1B5E20) and gold (#F2B01E).
+- Logo added to the district pages' business schema for Google.
+
 ## Service area: 2 → 4 districts
 - Pathanamthitta, Kottayam, **Alappuzha**, **Kollam** in all titles, meta descriptions, intros,
   coverage cards, footers and the FAQ (visible text and FAQ schema).
