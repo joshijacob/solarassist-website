@@ -346,6 +346,58 @@ header {
     border-color: var(--primary);
 }
 
+.form-intro {
+    margin-bottom: 16px;
+    color: #555;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+@media (max-width: 600px) {
+    .form-row { grid-template-columns: 1fr; }
+}
+
+select.form-control,
+textarea.form-control {
+    font: inherit;
+    background: #fff;
+}
+
+.form-control.invalid {
+    border-color: #d93025;
+}
+
+.form-error {
+    display: none;
+    color: #d93025;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.btn-whatsapp-submit {
+    width: 100%;
+    background: #25D366;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    font-size: 1.05rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-whatsapp-submit:hover {
+    background: #1ebe5b;
+}
+
+.form-success a {
+    color: #fff;
+    text-decoration: underline;
+}
+
 .form-success {
     display: none;
     background: var(--success);

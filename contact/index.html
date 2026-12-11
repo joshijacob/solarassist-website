@@ -7,9 +7,9 @@
   <title>Contact Solar Assist – Get in Touch | Solar Support in Kerala</title>
 
   <meta name="description"
-        content="Contact Solar Assist for solar maintenance, AMC, panel cleaning, inverter repair & monitoring support across Kottayam & Pathanamthitta districts. Fill the form or call us." />
+        content="Contact Solar Assist for solar maintenance, AMC, panel cleaning, inverter repair & monitoring support across Pathanamthitta, Kottayam, Alappuzha & Kollam districts. Fill the form or call us." />
 
-  <link rel="canonical" href="https://solarassist.in/contact/" />
+  <link rel="canonical" href="https://www.solarassist.in/contact/" />
 
   <!-- Global CSS -->
   <link rel="stylesheet" href="/css/style.css" />
@@ -17,9 +17,27 @@
   <!-- Font Awesome -->
   <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-MBQN5N63');
+  </script>
 </head>
 
 <body>
+
+<!-- GTM (noscript) -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MBQN5N63"
+          height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
 
 <!-- ================= HEADER (COMMON) ================= -->
 <header>
@@ -40,10 +58,10 @@
     </nav>
 
     <div class="cta-buttons">
-      <a href="tel:8281770660" class="btn btn-primary">
+      <a href="tel:+918281770660" class="btn btn-primary">
         <i class="fas fa-phone"></i> Call Now
       </a>
-      <a href="https://wa.me/8281770660" target="_blank" class="btn btn-secondary">
+      <a href="https://wa.me/918281770660?text=Hi%20Solar%20Assist%2C%20I%20need%20solar%20service.%20My%20location%3A%20" target="_blank" class="btn btn-secondary">
         <i class="fab fa-whatsapp"></i> WhatsApp
       </a>
     </div>
@@ -95,7 +113,7 @@
           <i class="fas fa-phone"></i>
           <div>
             <h3>Call Us</h3>
-            <p><a href="tel:8281770660">8281770660</a></p>
+            <p><a href="tel:+918281770660">8281770660</a></p>
           </div>
         </div>
         <div class="contact-item">
@@ -109,29 +127,94 @@
 
       <!-- Contact Form -->
       <div class="contact-form">
-        <h2>Send Us a Message</h2>
-        <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+        <h2>Book a Service</h2>
+        <p class="form-intro">Fill in the details and tap the button — your request opens in WhatsApp, ready to send.</p>
+        <form id="contactForm" novalidate>
           <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="name" class="form-control" required />
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" class="form-control" autocomplete="name" required />
           </div>
 
           <div class="form-group">
-            <label for="email">Your Email</label>
-            <input type="email" id="email" name="_replyto" class="form-control" required />
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" class="form-control" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number" pattern="[0-9+\s-]{10,15}" required />
           </div>
 
           <div class="form-group">
-            <label for="message">Your Message</label>
-            <textarea id="message" name="message" class="form-control" required></textarea>
+            <label for="customerType">I am a *</label>
+            <select id="customerType" name="customerType" class="form-control" required>
+              <option value="Homeowner / Business owner">Homeowner / Business owner</option>
+              <option value="Solar installer (service partner)">Solar installer (service partner)</option>
+            </select>
           </div>
 
-          <button type="submit" class="btn btn-primary">
-            <i class="fas fa-paper-plane"></i> Send Message
+          <div class="form-row">
+            <div class="form-group">
+              <label for="district">District *</label>
+              <select id="district" name="district" class="form-control" required>
+                <option value="">Select district</option>
+                <option>Pathanamthitta</option>
+                <option>Kottayam</option>
+                <option>Alappuzha</option>
+                <option>Kollam</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="town">Town / Area *</label>
+              <input type="text" id="town" name="town" class="form-control" placeholder="e.g. Thiruvalla" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Needed *</label>
+            <select id="service" name="service" class="form-control" required>
+              <option value="">Select a service</option>
+              <option>No / low power generation</option>
+              <option>Inverter error or shutdown</option>
+              <option>Monitoring app offline</option>
+              <option>Panel cleaning</option>
+              <option>AMC (annual maintenance)</option>
+              <option>Inspection / health check</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="brand">Inverter Brand</label>
+              <select id="brand" name="brand" class="form-control">
+                <option value="">Not sure</option>
+                <option>Growatt</option>
+                <option>Solis</option>
+                <option>Deye</option>
+                <option>Sungrow</option>
+                <option>SMA</option>
+                <option>Fronius</option>
+                <option>Sofar</option>
+                <option>Enphase</option>
+                <option>Delta</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="size">System Size (kW)</label>
+              <input type="text" id="size" name="size" class="form-control" inputmode="decimal" placeholder="e.g. 3" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Problem Details</label>
+            <textarea id="message" name="message" class="form-control" rows="3" placeholder="Error code shown, since when, installer name, etc."></textarea>
+          </div>
+
+          <div id="formError" class="form-error" role="alert"></div>
+
+          <button type="submit" class="btn btn-whatsapp-submit">
+            <i class="fab fa-whatsapp"></i> Send Request on WhatsApp
           </button>
 
-          <div id="formSuccess" class="form-success">
-            Thank you! Your message has been sent.
+          <div id="formSuccess" class="form-success" role="status">
+            WhatsApp opened with your request — please tap <strong>Send</strong> there. Didn’t open? Call <a href="tel:+918281770660">82817 70660</a>.
           </div>
         </form>
       </div>
@@ -191,8 +274,7 @@
         <div class="service-content">
           <h3>Which districts do you currently serve?</h3>
           <p>
-            We currently provide services in Kottayam and Pathanamthitta districts.
-            Expansion to nearby districts is planned.
+            We provide service across Pathanamthitta, Kottayam, Alappuzha and Kollam districts — including systems installed by companies based outside these districts.
           </p>
         </div>
       </div>
@@ -261,10 +343,10 @@
     <h2>Have Questions?</h2>
     <p>Feel free to call or WhatsApp us anytime for immediate assistance.</p>
 
-    <a href="tel:8281770660" class="btn btn-primary">
+    <a href="tel:+918281770660" class="btn btn-primary">
       <i class="fas fa-phone"></i> Call Now
     </a>
-    <a href="https://wa.me/8281770660" target="_blank" class="btn btn-secondary">
+    <a href="https://wa.me/918281770660?text=Hi%20Solar%20Assist%2C%20I%20need%20solar%20service.%20My%20location%3A%20" target="_blank" class="btn btn-secondary">
       <i class="fab fa-whatsapp"></i> WhatsApp
     </a>
   </div>
@@ -290,9 +372,20 @@
       </ul>
     </div>
 
+
+    <div class="footer-column service-areas">
+      <h3>Service Areas</h3>
+      <ul class="footer-links">
+        <li><a href="/solar-service-pathanamthitta/">Pathanamthitta</a></li>
+        <li><a href="/solar-service-kottayam/">Kottayam</a></li>
+        <li><a href="/solar-service-alappuzha/">Alappuzha</a></li>
+        <li><a href="/solar-service-kollam/">Kollam</a></li>
+      </ul>
+    </div>
+
     <div class="footer-column">
       <h3>Contact Info</h3>
-      <p><i class="fas fa-phone"></i> <a href="tel:8281770660">8281770660</a></p>
+      <p><i class="fas fa-phone"></i> <a href="tel:+918281770660">8281770660</a></p>
       <p><i class="fas fa-envelope"></i> solarassist25@gmail.com</p>
     </div>
 

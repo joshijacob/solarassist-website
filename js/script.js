@@ -54,54 +54,66 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     /* =========================================
-       CONTACT FORM HANDLING (FORMPREE)
+       BOOKING FORM -> WHATSAPP
+       Builds a formatted message and opens WhatsApp chat.
     ========================================= */
+    const WHATSAPP_NUMBER = '918281770660';
     const formSuccess = document.getElementById('formSuccess');
+    const formError = document.getElementById('formError');
 
     if (contactForm) {
         contactForm.addEventListener('submit', function (e) {
             e.preventDefault();
 
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            const originalText = submitBtn.innerHTML;
-
-            submitBtn.innerHTML = '⏳ Sending...';
-            submitBtn.disabled = true;
-
-            const formData = new FormData(contactForm);
-
-            /* 🔥 Lead intent tagging */
-            formData.append('page', window.location.pathname);
-            formData.append('source', document.referrer || 'Direct');
-            formData.append('device', window.innerWidth <= 768 ? 'Mobile' : 'Desktop');
-
-            fetch(contactForm.action, {
-                method: 'POST',
-                body: formData,
-                headers: { 'Accept': 'application/json' }
-            })
-            .then(response => {
-                if (!response.ok) throw new Error('Form error');
-
-                if (formSuccess) {
-                    formSuccess.style.display = 'block';
-                }
-
-                contactForm.reset();
-
-                setTimeout(() => {
-                    if (formSuccess) formSuccess.style.display = 'none';
-                }, 5000);
-
-            })
-            .catch(() => {
-                alert('Unable to send request. Please call or WhatsApp us for faster support.');
-            })
-            .finally(() => {
-                submitBtn.innerHTML = originalText;
-                submitBtn.disabled = false;
+            // Validate required fields
+            let firstInvalid = null;
+            contactForm.querySelectorAll('[required]').forEach(field => {
+                const ok = field.value.trim() !== '' && field.checkValidity();
+                field.classList.toggle('invalid', !ok);
+                if (!ok && !firstInvalid) firstInvalid = field;
             });
+
+            if (firstInvalid) {
+                formError.textContent = 'Please fill in all fields marked * (phone must be a valid number).';
+                formError.style.display = 'block';
+                firstInvalid.focus();
+                return;
+            }
+            formError.style.display = 'none';
+
+            const v = id => (document.getElementById(id)?.value || '').trim();
+            const lines = [
+                '*New Service Request – solarassist.in*',
+                '',
+                'Name: ' + v('name'),
+                'Phone: ' + v('phone'),
+                'Customer type: ' + v('customerType'),
+                'Location: ' + v('town') + ', ' + v('district'),
+                'Service: ' + v('service'),
+            ];
+            if (v('brand')) lines.push('Inverter: ' + v('brand'));
+            if (v('size')) lines.push('System size: ' + v('size') + ' kW');
+            if (v('message')) lines.push('', 'Details: ' + v('message'));
+
+            const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+
+            if (window.gtag) {
+                gtag('event', 'whatsapp_form_submit', {
+                    district: v('district'),
+                    service: v('service'),
+                    customer_type: v('customerType')
+                });
+            }
+
+            const win = window.open(url, '_blank');
+            if (!win) window.location.href = url; // popup blocked: open in same tab
+
+            if (formSuccess) formSuccess.style.display = 'block';
         });
+
+        // Clear red border as the user fixes a field
+        contactForm.addEventListener('input', e => e.target.classList.remove('invalid'));
+        contactForm.addEventListener('change', e => e.target.classList.remove('invalid'));
     }
 
     /* =========================================

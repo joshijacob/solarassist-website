@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/solar-services-kottayam", "destination": "/solar-service-kottayam/", "permanent": true },
+    { "source": "/solar-services-kottayam/", "destination": "/solar-service-kottayam/", "permanent": true }
+  ]
+}

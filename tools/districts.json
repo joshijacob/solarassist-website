@@ -1,0 +1,236 @@
+{
+  "_note": "DRAFT locality lists - please correct. Each district: hub town -> nearby places. Edit this file, then run: python tools/build_districts.py",
+  "pathanamthitta": {
+    "name": "Pathanamthitta",
+    "intro": "From Thiruvalla and Mallappally to the hill areas of Konni and Ranni, we look after rooftop solar systems for homes, churches, schools and shops across Pathanamthitta district — whichever company installed them.",
+    "local_note": "Many systems in Pathanamthitta were installed by companies based in Kochi or Thiruvananthapuram who find it hard to send a technician for a small fault. That is exactly the work we do.",
+    "hubs": {
+      "Thiruvalla": [
+        "Kuttapuzha",
+        "Muthoor",
+        "Kavumbhagam",
+        "Eraviperoor",
+        "Othara",
+        "Kumbanad",
+        "Pullad",
+        "Kuttoor",
+        "Niranam",
+        "Peringara",
+        "Kaviyoor"
+      ],
+      "Mallappally": [
+        "Kallooppara",
+        "Keezhvaipur",
+        "Vennikulam",
+        "Kunnamthanam",
+        "Anicadu",
+        "Kottangal",
+        "Ezhumattoor"
+      ],
+      "Pathanamthitta Town": [
+        "Kozhencherry",
+        "Aranmula",
+        "Omallur",
+        "Elanthoor",
+        "Kumbazha",
+        "Mylapra",
+        "Vazhamuttom"
+      ],
+      "Adoor": [
+        "Pandalam",
+        "Enathu",
+        "Kodumon",
+        "Ezhamkulam",
+        "Kadampanad",
+        "Pallickal",
+        "Thumpamon"
+      ],
+      "Konni": [
+        "Pramadom",
+        "Vakayar",
+        "Kalanjoor",
+        "Thannithode",
+        "Aruvappulam"
+      ],
+      "Ranni": [
+        "Vadasserikara",
+        "Pazhavangadi",
+        "Athikayam",
+        "Perunad",
+        "Vechoochira"
+      ]
+    },
+    "town_pages": {
+      "Solar service in Thiruvalla": "/solar-service-in-thiruvalla/",
+      "Solar AMC in Thiruvalla": "/solar-amc-thiruvalla/",
+      "Panel cleaning in Thiruvalla": "/solar-panel-cleaning-thiruvalla/"
+    }
+  },
+  "kottayam": {
+    "name": "Kottayam",
+    "intro": "Our base is in Changanacherry, so Kottayam district is home ground — from Changanacherry and Kottayam town to Pala, Kanjirappally and Vaikom.",
+    "local_note": "Being based in Changanacherry means shorter travel and quicker visits for most of Kottayam district.",
+    "hubs": {
+      "Changanacherry": [
+        "Vazhappally",
+        "Kurichy",
+        "Madappally",
+        "Thrikkodithanam",
+        "Paippad",
+        "Karukachal",
+        "Vakathanam"
+      ],
+      "Kottayam Town": [
+        "Kumaranalloor",
+        "Nattakom",
+        "Chingavanam",
+        "Puthuppally",
+        "Pampady",
+        "Manarcad",
+        "Kumarakom",
+        "Thiruvarppu"
+      ],
+      "Ettumanoor": [
+        "Athirampuzha",
+        "Neendoor",
+        "Kidangoor",
+        "Kuravilangad",
+        "Kaduthuruthy"
+      ],
+      "Pala": [
+        "Bharananganam",
+        "Ramapuram",
+        "Mutholy",
+        "Uzhavoor",
+        "Erattupetta",
+        "Poonjar"
+      ],
+      "Kanjirappally": [
+        "Ponkunnam",
+        "Mundakayam",
+        "Erumely",
+        "Chirakkadavu",
+        "Koovappally"
+      ],
+      "Vaikom": [
+        "Thalayolaparambu",
+        "Thalayazham",
+        "Chempu",
+        "Udayanapuram",
+        "Vechoor"
+      ]
+    },
+    "town_pages": {
+      "Solar service in Changanacherry": "/solar-service-in-changanacherry/",
+      "Panel cleaning in Changanacherry": "/solar-panel-cleaning-changanacherry/",
+      "Panel cleaning in Kottayam": "/solar-panel-cleaning-kottayam/"
+    }
+  },
+  "alappuzha": {
+    "name": "Alappuzha",
+    "intro": "We service solar systems across Alappuzha district — from Cherthala in the north through Alappuzha town and Kuttanad to Chengannur, Mavelikkara, Kayamkulam and Haripad.",
+    "local_note": "Coastal salt and humidity in Alappuzha speed up corrosion of panel frames, connectors and earthing. Regular inspection and cleaning matter more here than inland.",
+    "hubs": {
+      "Alappuzha Town": [
+        "Punnapra",
+        "Ambalappuzha",
+        "Kalavoor",
+        "Mannancherry",
+        "Aryad"
+      ],
+      "Cherthala": [
+        "Pattanakkad",
+        "Thuravoor",
+        "Arookutty",
+        "Muhamma",
+        "Kanjikuzhy",
+        "Mararikulam"
+      ],
+      "Kuttanad": [
+        "Ramankary",
+        "Champakulam",
+        "Edathua",
+        "Kainakary",
+        "Pulincunnu",
+        "Thalavady"
+      ],
+      "Chengannur": [
+        "Mulakuzha",
+        "Puliyoor",
+        "Thiruvanvandoor",
+        "Pandanad",
+        "Venmony",
+        "Ala"
+      ],
+      "Mavelikkara": [
+        "Chettikulangara",
+        "Thazhakara",
+        "Thekkekara",
+        "Chunakkara",
+        "Nooranad",
+        "Charummood"
+      ],
+      "Kayamkulam & Haripad": [
+        "Krishnapuram",
+        "Pathiyoor",
+        "Muthukulam",
+        "Karthikappally",
+        "Pallippad",
+        "Cheppad",
+        "Thrikkunnapuzha"
+      ]
+    },
+    "town_pages": {}
+  },
+  "kollam": {
+    "name": "Kollam",
+    "intro": "We support home and commercial solar owners across Kollam district — Kollam town, Karunagappally, Sasthamcotta, Kottarakkara, Punalur and Paravur.",
+    "local_note": "Coastal areas of Kollam face salt-air corrosion, while the Punalur side sees more dust and heat. We adjust inspection and cleaning schedules to suit each site.",
+    "hubs": {
+      "Kollam Town": [
+        "Kilikolloor",
+        "Kadappakada",
+        "Kavanad",
+        "Eravipuram",
+        "Kottiyam",
+        "Mayyanad"
+      ],
+      "Karunagappally": [
+        "Oachira",
+        "Chavara",
+        "Thevalakkara",
+        "Clappana",
+        "Kulasekharapuram",
+        "Thodiyoor"
+      ],
+      "Sasthamcotta": [
+        "Mynagappally",
+        "Sooranad",
+        "Poruvazhy",
+        "Kunnathur"
+      ],
+      "Kottarakkara": [
+        "Ezhukone",
+        "Neduvathoor",
+        "Puthur",
+        "Pooyappally",
+        "Kareepra"
+      ],
+      "Punalur": [
+        "Anchal",
+        "Pathanapuram",
+        "Karavaloor",
+        "Piravanthoor",
+        "Thenmala"
+      ],
+      "Paravur & Chathannoor": [
+        "Paravur",
+        "Chathannoor",
+        "Kalluvathukkal",
+        "Poothakkulam",
+        "Adichanalloor"
+      ]
+    },
+    "town_pages": {}
+  }
+}

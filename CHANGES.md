@@ -1,0 +1,48 @@
+# solarassist.in – Update (11 Dec 2026)
+
+This folder is a full copy of the live site (www.solarassist.in) with the changes below.
+To publish: replace the repository's files with these (keep any repo-only files such as
+`vercel.json` or `package.json` if they exist), commit, and push. Vercel deploys automatically.
+
+## Bug fixes
+- **WhatsApp links fixed (23 buttons)** – were `wa.me/8281770660` (no country code, broken).
+  Now `wa.me/918281770660` with a pre-filled greeting.
+- **Call links** – now `tel:+918281770660` (37 links).
+- **Contact form fixed** – was posting to the placeholder `formspree.io/f/your-form-id`, so every
+  enquiry was lost. Replaced with a "Book a Service" form that opens WhatsApp with the customer's
+  details (name, phone, homeowner/installer, district, town, service, inverter brand, kW, details).
+  Files: `contact/index.html`, `js/script.js`, `css/style.css`.
+- **Canonical URLs** – 9 pages pointed to `https://solarassist.in/...`, which redirects to `www`.
+  All now use `https://www.solarassist.in/...`.
+- **Google Tag Manager (GTM-MBQN5N63)** – was missing on 5 pages (about, contact, testimonials,
+  why-choose-us, solar-monitoring-support). Added.
+
+## Service area: 2 → 4 districts
+- Pathanamthitta, Kottayam, **Alappuzha**, **Kollam** in all titles, meta descriptions, intros,
+  coverage cards, footers and the FAQ (visible text and FAQ schema).
+- Removed "Expansion to nearby districts is planned."
+
+## New pages
+- `/solar-service-pathanamthitta/`, `/solar-service-kottayam/`, `/solar-service-alappuzha/`,
+  `/solar-service-kollam/` – district service pages with locality lists, FAQ, Service + FAQPage
+  schema, district-specific WhatsApp message.
+- Footer "Service Areas" column added to every page; coverage-card district names link to them.
+- Generated from `tools/districts.json` by `python tools/build_districts.py`.
+
+## Existing town pages (were not linked from anywhere)
+- `solar-service-in-thiruvalla`, `solar-amc-thiruvalla`, `solar-panel-cleaning-thiruvalla`,
+  `solar-service-in-changanacherry`, `solar-panel-cleaning-changanacherry`, `solar-panel-cleaning-kottayam`:
+  fixed WhatsApp/call links, added GTM and the Service Areas footer, and linked them from the
+  Pathanamthitta / Kottayam district pages.
+- `solar-services-kottayam` removed (duplicate of the new Kottayam district page, and it linked to
+  two pages that never existed). `vercel.json` 301-redirects it to `/solar-service-kottayam/`.
+- `api/send-email.js` and `send_email.php` are not used by any page; left unchanged.
+
+## SEO files (new)
+- `sitemap.xml` (20 pages) and `robots.txt`. Regenerate with `python tools/build_sitemap.py`.
+- `.vercelignore` keeps `tools/` off the live site.
+
+## After deploying
+1. Test the booking form and a WhatsApp button on a phone.
+2. Google Search Console → add `www.solarassist.in` → submit `sitemap.xml`
+   → request indexing for the 4 district pages.
