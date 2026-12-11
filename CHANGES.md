@@ -55,6 +55,16 @@ To publish: replace the repository's files with these (keep any repo-only files 
   and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
   "Who We Help" section on the homepage.
 
+## Lead register (Google Sheet)
+- Both forms save each submission to a Google Sheet (via Google Apps Script) before opening WhatsApp,
+  so leads are kept even if the visitor never taps Send. Tabs: Service Leads, Installer Leads, with a
+  Status dropdown and Notes column; optional email alert per lead.
+- Script + setup steps: `tools/lead-register/` (Code.gs, README.md). Paste the web-app URL into
+  `LEAD_ENDPOINT` in `js/script.js`; until then forms work exactly as before.
+- Spam trap field and a privacy note under each form button.
+- Form/click tracking now pushes to the Google Tag Manager dataLayer (it called `gtag`, which the
+  site doesn't load). Events: `whatsapp_form_submit`, `installer_partner_submit`.
+
 ## Alignment pass (all pages)
 - `.section-title` now styled site-wide: centred, consistent size, green highlight word. Intro paragraph
   after a title is centred (guide text in `.prose` stays left-aligned).

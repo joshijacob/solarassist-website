@@ -516,6 +516,26 @@ header {
     border: 0;
 }
 
+/* Spam trap: hidden from people, bots fill it in */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.form-note {
+    font-size: 13px;
+    color: #666;
+    margin-top: 10px;
+}
+
+.form-note i {
+    color: var(--primary);
+    margin-right: 4px;
+}
+
 .contact-form {
     background: #fff;
     padding: 25px;

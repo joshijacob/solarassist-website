@@ -301,9 +301,16 @@
 
           <div id="formError" class="form-error" role="alert"></div>
 
-          <button type="submit" class="btn btn-whatsapp-submit">
-            <i class="fab fa-whatsapp"></i> Send Request on WhatsApp
-          </button>
+        <div class="hp-field" aria-hidden="true">
+          <label for="hpContact">Leave this empty</label>
+          <input type="text" id="hpContact" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <button type="submit" class="btn btn-whatsapp-submit">
+          <i class="fab fa-whatsapp"></i> Send Request on WhatsApp
+        </button>
+        <p class="form-note"><i class="fas fa-lock"></i> We save these details only to respond to your request.</p>
+
 
           <div id="formSuccess" class="form-success" role="status">
             WhatsApp opened with your request — please tap <strong>Send</strong> there. Didn’t open? Call <a href="tel:+918281770660">82817 70660</a>.

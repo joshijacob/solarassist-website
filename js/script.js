@@ -58,6 +58,38 @@ document.addEventListener('DOMContentLoaded', function () {
        Builds a formatted message and opens WhatsApp chat.
     ========================================= */
     const WHATSAPP_NUMBER = '918281770660';
+
+    /* Lead register: Google Apps Script web-app URL (see tools/lead-register/README.md).
+       Leave '' to skip saving. */
+    const LEAD_ENDPOINT = '';
+
+    // Save a submission to the Google Sheet. Uses sendBeacon so it still
+    // completes while the browser switches to WhatsApp.
+    function saveLead(type, fields, form) {
+        const endpoint = window.SA_LEAD_ENDPOINT || LEAD_ENDPOINT;
+        if (!endpoint) return;
+        const hp = form.querySelector('input[name="website"]');
+        const payload = JSON.stringify(Object.assign({
+            type: type,
+            page: window.location.pathname,
+            website: hp ? hp.value : ''
+        }, fields));
+        try {
+            const blob = new Blob([payload], { type: 'text/plain;charset=utf-8' });
+            if (navigator.sendBeacon && navigator.sendBeacon(endpoint, blob)) return;
+        } catch (err) { /* fall through */ }
+        fetch(endpoint, {
+            method: 'POST', mode: 'no-cors', keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: payload
+        }).catch(() => {});
+    }
+
+    // Analytics: the site uses Google Tag Manager, so push events to its dataLayer.
+    function track(eventName, params) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+    }
     const formSuccess = document.getElementById('formSuccess');
     const formError = document.getElementById('formError');
 
@@ -97,13 +129,17 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
 
-            if (window.gtag) {
-                gtag('event', 'whatsapp_form_submit', {
-                    district: v('district'),
-                    service: v('service'),
-                    customer_type: v('customerType')
-                });
-            }
+            saveLead('service', {
+                name: v('name'), phone: v('phone'), customerType: v('customerType'),
+                district: v('district'), town: v('town'), service: v('service'),
+                brand: v('brand'), size: v('size'), message: v('message')
+            }, contactForm);
+
+            track('whatsapp_form_submit', {
+                district: v('district'),
+                service: v('service'),
+                customer_type: v('customerType')
+            });
 
             const win = window.open(url, '_blank');
             if (!win) window.location.href = url; // popup blocked: open in same tab
@@ -163,9 +199,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
 
-            if (window.gtag) {
-                gtag('event', 'installer_partner_submit', { districts: districts.join(',') });
-            }
+            saveLead('installer', {
+                company: v('company'), contactName: v('contactName'), phone: v('partnerPhone'),
+                districts: districts.join(', '), siteCount: v('siteCount'), brands: v('partnerBrands'),
+                arrangement: v('arrangement'), message: v('partnerMessage')
+            }, partnerForm);
+
+            track('installer_partner_submit', { districts: districts.join(',') });
 
             const win = window.open(url, '_blank');
             if (!win) window.location.href = url;
@@ -201,11 +241,7 @@ document.addEventListener('DOMContentLoaded', function () {
         el.addEventListener('click', function () {
             const eventName = el.getAttribute('data-track');
 
-            if (window.gtag) {
-                gtag('event', eventName, {
-                    page_location: window.location.href
-                });
-            }
+            track(eventName, { page_location: window.location.href });
         });
     });
 
