@@ -228,7 +228,7 @@ def build(slug, d):
 </div>
 
 <!-- ================= HERO ================= -->
-<section class="hero" style="padding:100px 20px 60px;">
+<section class="hero hero-small">
   <div class="container">
     <h1>Solar Service in {escape(name)} District</h1>
     <p>{escape(d["intro"])}</p>

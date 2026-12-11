@@ -55,6 +55,15 @@ To publish: replace the repository's files with these (keep any repo-only files 
   and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
   "Who We Help" section on the homepage.
 
+## Alignment pass (all pages)
+- `.section-title` now styled site-wide: centred, consistent size, green highlight word. Intro paragraph
+  after a title is centred (guide text in `.prose` stays left-aligned).
+- Card icons get a round green badge; cards are equal height with "Learn More" buttons lined up at the bottom.
+- Inner-page banners unified (`.hero-small`, inline padding removed, generator updated).
+- Contact page: styled contact cards (icon + text), map moved into the details column beside the form
+  (separate "Find Us" section removed), CTA section background alternates.
+- Footer: links and phone readable on the dark background, icons in brand gold.
+
 ## Desktop layout
 - Card grids size themselves to their item count: 4 cards → 4 across on wide screens (2×2 on tablets),
   5 cards → 3 + 2 centred. No more single card alone on a row with empty space beside it.
