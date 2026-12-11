@@ -22,7 +22,7 @@ def faq_section(faqs, bg=""):
 <section class="section-padding{bg}">
   <div class="container">
     <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
-    <div class="services-grid">
+    <div class="services-grid faq-grid">
 {cards}
     </div>
   </div>

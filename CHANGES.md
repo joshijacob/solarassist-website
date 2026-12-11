@@ -55,6 +55,13 @@ To publish: replace the repository's files with these (keep any repo-only files 
   and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
   "Who We Help" section on the homepage.
 
+## Desktop layout
+- Card grids size themselves to their item count: 4 cards → 4 across on wide screens (2×2 on tablets),
+  5 cards → 3 + 2 centred. No more single card alone on a row with empty space beside it.
+- FAQ grids (`.faq-grid`) are 2 columns on desktop.
+- Guide text (`.prose`) is centred; section spacing 80px → 64px, and two white sections in a row
+  no longer stack both paddings.
+
 ## Installer partnership options
 - `/for-installers/`: new "Ways to Work With Us" section – Per-Job Service, AMC Partner,
   Warranty & Breakdown Cover – plus a 4-step "Getting Started" onboarding.

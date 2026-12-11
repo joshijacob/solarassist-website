@@ -296,7 +296,7 @@ def build(slug, d):
 <section class="section-padding">
   <div class="container">
     <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
-    <div class="services-grid">
+    <div class="services-grid faq-grid">
 {faq_html}
     </div>
   </div>
