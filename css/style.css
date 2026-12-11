@@ -517,6 +517,102 @@ footer {
 }
 
 /* =====================================================
+   ARTICLE / GUIDE CONTENT
+===================================================== */
+.prose {
+    max-width: 860px;
+}
+
+.prose p {
+    margin-bottom: 14px;
+}
+
+.prose h3 {
+    margin: 28px 0 10px;
+    color: var(--primary);
+}
+
+.prose ul,
+.prose ol {
+    margin: 0 0 16px 22px;
+}
+
+.prose li {
+    margin-bottom: 6px;
+}
+
+.prose a {
+    color: var(--primary);
+}
+
+.prose .check-list,
+.prose .link-list {
+    list-style: none;
+    margin-left: 0;
+}
+
+.prose .check-list li,
+.prose .link-list li {
+    position: relative;
+    padding-left: 26px;
+}
+
+.prose .check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.prose .link-list li::before {
+    content: "\203A";
+    position: absolute;
+    left: 6px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.compare > div {
+    background: var(--light);
+    border-radius: 6px;
+    padding: 16px 18px 4px;
+}
+
+.compare h4 {
+    margin-bottom: 8px;
+}
+
+.simple-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+}
+
+.simple-table th,
+.simple-table td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.simple-table th {
+    background: var(--primary);
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .compare { grid-template-columns: 1fr; }
+}
+
+/* =====================================================
    11. RESPONSIVE
 ===================================================== */
 @media (max-width: 992px) {

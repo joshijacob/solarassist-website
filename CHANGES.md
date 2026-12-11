@@ -55,6 +55,14 @@ To publish: replace the repository's files with these (keep any repo-only files 
   and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
   "Who We Help" section on the homepage.
 
+## Content expansion
+- Homepage: "Why your solar system needs regular service", common problems, how it works (~410 words).
+- Service pages expanded to ~480–620 words with practical guides and a visible FAQ + FAQPage schema:
+  AMC (is it right for you, AMC vs no AMC, visit checklist), cleaning (how often in Kerala, signs,
+  DIY risks), inverter repair (common fault groups, what to do before calling), monitoring
+  (why the app shows offline, brand → app table, expected units per kW).
+- Inserted by `tools/content_expansion.py` (one-off, skips pages already done). New `.prose` styles in style.css.
+
 ## SEO quick fixes
 - Removed the placeholder testimonials (made-up names with stock photos from randomuser.me);
   `/testimonials/` is now an honest "Customer Reviews" page asking for real feedback.
