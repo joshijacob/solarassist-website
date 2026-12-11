@@ -238,8 +238,9 @@ header {
 .hero {
     margin-top: 58px;
     padding: 120px 20px 80px;
+    /* Photo: Unsplash (free licence), self-hosted & compressed */
     background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
-    url('https://images.unsplash.com/photo-1509391366360-2e959784a276') center/cover;
+    url('/images/hero/solar-panels-1600.webp') center/cover;
     color: #fff;
     text-align: center;
 }
@@ -535,6 +536,11 @@ footer {
 }
 
 @media (max-width: 768px) {
+    .hero {
+        background-image: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+        url('/images/hero/solar-panels-800.webp');
+    }
+
     .logo img {
         height: 38px;
     }

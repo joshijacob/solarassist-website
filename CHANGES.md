@@ -55,6 +55,14 @@ To publish: replace the repository's files with these (keep any repo-only files 
   and a partner enquiry form that opens WhatsApp. Linked from the main menu, footers and a new
   "Who We Help" section on the homepage.
 
+## SEO quick fixes
+- Removed the placeholder testimonials (made-up names with stock photos from randomuser.me);
+  `/testimonials/` is now an honest "Customer Reviews" page asking for real feedback.
+- Hero photo self-hosted and compressed: 3.6 MB from Unsplash → 150 KB (desktop) / 75 KB (mobile).
+- LocalBusiness structured data and Open Graph/Twitter tags on every page, plus a 1200×630 share image.
+  Managed by `python tools/seo_head.py` (run it after `build_districts.py`, before `build_sitemap.py`).
+- Homepage FAQ is now visible on the page, matching its FAQ structured data.
+
 ## SEO files (new)
 - `sitemap.xml` (21 pages) and `robots.txt`. Regenerate with `python tools/build_sitemap.py`.
 - `.vercelignore` keeps `tools/` off the live site.

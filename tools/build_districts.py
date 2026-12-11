@@ -1,6 +1,7 @@
 """Build the district service-area pages from tools/districts.json.
 
 Run from the site folder:  python tools/build_districts.py
+Then run tools/seo_head.py and tools/build_sitemap.py.
 Creates /solar-service-<district>/index.html for each district.
 """
 import json
